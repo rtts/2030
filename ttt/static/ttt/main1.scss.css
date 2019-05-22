@@ -20,7 +20,13 @@ div.project {
     height: 300px;
     background-image: url("schildje.png");
     background-size: contain;
-    background-position: center; }
+    background-position: center;
+    overflow: hidden; }
+    div.project div.image img {
+      display: block;
+      margin: auto;
+      margin-top: 80px;
+      width: 60%; }
   div.project h1, div.project h2 {
     text-align: center;
     margin: 10px; }

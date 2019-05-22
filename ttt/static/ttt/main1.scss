@@ -26,6 +26,14 @@ div.project {
     background-image: url('schildje.png');
     background-size: contain;
     background-position: center;
+    overflow: hidden;
+
+    img {
+      display: block;
+      margin: auto;
+      margin-top: 80px;
+      width: 60%;
+    }
   }
 
   h1, h2 {
