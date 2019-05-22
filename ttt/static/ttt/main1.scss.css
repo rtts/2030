@@ -1,0 +1,32 @@
+body, html {
+  font-family: sans-serif;
+  background: #889bb2; }
+
+main {
+  display: block;
+  padding: 2em; }
+
+header {
+  padding: 2em; }
+  header img {
+    width: 300px; }
+
+div.project {
+  width: 200px;
+  height: 300px;
+  float: left; }
+  div.project div.image {
+    margin-top: -50px;
+    height: 300px;
+    background-image: url("schildje.png");
+    background-size: contain;
+    background-position: center; }
+  div.project h1, div.project h2 {
+    text-align: center;
+    margin: 10px; }
+  div.project h1 {
+    font-size: 20px; }
+  div.project h2 {
+    font-size: 16px; }
+
+/*# sourceMappingURL=main1.scss.css.map */

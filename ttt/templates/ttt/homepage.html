@@ -6,9 +6,12 @@
     {% for project in projects %}
       <div class="project">
         <h1>{{project.title}}</h1>
-        {% if project.image %}
-          <img src="{% thumbnail project.image 400x400 %}">
-        {% endif %}
+        <h2>{{project.by}}</h2>
+        <div class="image">
+          {% if project.image %}
+            <img src="{% thumbnail project.image 400x400 %}">
+          {% endif %}
+        </div>
       </div>
     {% endfor %}
   </section>
