@@ -1,0 +1,15 @@
+{% extends 'ttt/base.html' %}
+{% load thumbnail %}
+
+{% block content %}
+  <section class="projects">
+    {% for project in projects %}
+      <div class="project">
+        <h1>{{project.title}}</h1>
+        {% if project.image %}
+          <img src="{% thumbnail project.image 400x400 %}">
+        {% endif %}
+      </div>
+    {% endfor %}
+  </section>
+{% endblock %}
