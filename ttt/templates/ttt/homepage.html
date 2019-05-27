@@ -1,18 +1,22 @@
 {% extends 'ttt/base.html' %}
-{% load thumbnail %}
+{% load static %}
 
 {% block content %}
-  <section class="projects">
-    {% for project in projects %}
-      <div class="project">
-        <h1>{{project.title}}</h1>
-        <h2>{{project.by}}</h2>
-        <div class="image">
-          {% if project.image %}
-            <img src="{% thumbnail project.image 400x400 %}">
-          {% endif %}
-        </div>
-      </div>
-    {% endfor %}
+  <div class="button">
+    <a href="{% url 'map' %}">
+      <img src="{% static 'ttt/schildje.svg' %}">
+    </a>
+  </div>
+
+  <section class="left">
+    {{left|safe}}
   </section>
+
+  <section class="right">
+    {{right|safe}}
+  </section>
+{% endblock %}
+
+{% block footer %}
+  {{footer|safe}}
 {% endblock %}

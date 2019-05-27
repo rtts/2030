@@ -14,3 +14,20 @@ class Project(models.Model):
     class Meta:
         ordering = ['title']
         verbose_name_plural = 'Projecten'
+
+class Config(models.Model):
+    TYPES = [
+        (10, 'Tekst links'),
+        (20, 'Tekst rechts'),
+        (90, 'Footer'),
+    ]
+
+    parameter = models.PositiveIntegerField(choices=TYPES, unique=True)
+    content = RichTextField('Inhoud', blank=True)
+
+    def __str__(self):
+        return "{}. {}".format(self.parameter, self.get_parameter_display())
+
+    class Meta:
+        verbose_name = 'Parameter'
+        ordering = ['parameter']

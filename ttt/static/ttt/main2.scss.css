@@ -2,43 +2,67 @@ body, html {
   margin: 0;
   padding: 0;
   font-family: sans-serif;
-  background: #889bb2; }
+  background: #889bb2;
+  line-height: 1.5; }
+
+h1, h2, h3, h4 {
+  color: white;
+  margin: 0;
+  margin-bottom: 1rem; }
+
+h1 {
+  font-size: 2em; }
 
 main {
   display: block; }
 
 header {
-  padding: 2em; }
+  padding: 30px; }
+  @media (max-width: 500px) {
+    header {
+      padding: 10px; } }
   header img {
-    width: 300px; }
+    display: block;
+    width: 400px; }
+    @media (max-width: 500px) {
+      header img {
+        width: 100%; } }
+
+div.button {
+  position: fixed;
+  bottom: 1em;
+  right: 1em; }
+
+section.left, section.right {
+  width: 50%;
+  min-height: 800px;
+  float: left;
+  padding: 40px;
+  box-sizing: border-box; }
+  @media (max-width: 500px) {
+    section.left, section.right {
+      width: 100%; } }
+  @media (max-width: 500px) {
+    section.left, section.right {
+      padding: 20px; } }
+
+section.right {
+  border-left: 1px solid #fff6; }
+
+footer {
+  padding: 40px;
+  font-size: 0.9em;
+  color: #0006;
+  clear: both;
+  border-top: 1px solid #fff6;
+  min-height: 400px; }
+  @media (max-width: 500px) {
+    footer {
+      padding: 20px; } }
 
 section.map img {
   display: block;
   width: 100%;
   height: auto; }
-
-div.project {
-  width: 200px;
-  height: 300px;
-  float: left; }
-  div.project div.image {
-    margin-top: -50px;
-    height: 300px;
-    background-image: url("schildje.png");
-    background-size: contain;
-    background-position: center;
-    overflow: hidden; }
-    div.project div.image img {
-      display: block;
-      margin: auto;
-      margin-top: 80px;
-      width: 60%; }
-  div.project h1, div.project h2 {
-    text-align: center;
-    margin: 10px; }
-  div.project h1 {
-    font-size: 20px; }
-  div.project h2 {
-    font-size: 16px; }
 
 /*# sourceMappingURL=main2.scss.css.map */

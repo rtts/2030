@@ -1,8 +1,23 @@
+$margin: 40px;
+$margin-small: 20px;
+$small: 500px;
+
 body, html {
   margin: 0;
   padding: 0;
   font-family: sans-serif;
   background: #889bb2;
+  line-height: 1.5;
+}
+
+h1, h2, h3, h4 {
+  color: white;
+  margin: 0;
+  margin-bottom: 1rem;
+}
+
+h1 {
+  font-size: 2em;
 }
 
 main {
@@ -10,10 +25,43 @@ main {
 }
 
 header {
-  padding: 2em;
+  padding: ($margin - 10px);
+  @media(max-width: $small) { padding: ($margin-small - 10px) }
   img {
-    width: 300px;
+    display: block;
+    width: 400px;
+    @media(max-width: $small) { width: 100% }
   }
+}
+
+div.button {
+  position: fixed;
+  bottom: 1em;
+  right: 1em;
+}
+
+section.left, section.right {
+  width: 50%;
+  @media(max-width: $small) { width: 100% }
+  min-height: 800px;
+  float: left;
+  padding: $margin;
+  @media(max-width: $small) { padding: $margin-small }
+  box-sizing: border-box;
+}
+
+section.right {
+  border-left: 1px solid #fff6;
+}
+
+footer {
+  padding: $margin;
+  @media(max-width: $small) { padding: $margin-small }
+  font-size: 0.9em;
+  color: #0006;
+  clear: both;
+  border-top: 1px solid #fff6;
+  min-height: 400px;
 }
 
 section.map {
@@ -21,39 +69,5 @@ section.map {
     display: block;
     width: 100%;
     height: auto;
-  }
-}
-
-div.project {
-  width: 200px;
-  height: 300px;
-  float: left;
-
-  div.image {
-    margin-top: -50px;
-    height: 300px;
-    background-image: url('schildje.png');
-    background-size: contain;
-    background-position: center;
-    overflow: hidden;
-
-    img {
-      display: block;
-      margin: auto;
-      margin-top: 80px;
-      width: 60%;
-    }
-  }
-
-  h1, h2 {
-    text-align: center;
-    margin: 10px;
-  }
-
-  h1 {
-    font-size: 20px;
-  }
-  h2 {
-    font-size: 16px;
   }
 }
