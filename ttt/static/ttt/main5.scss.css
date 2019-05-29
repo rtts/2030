@@ -22,7 +22,7 @@ a {
   color: white;
   text-decoration: none;
   font-weight: bold;
-  border-bottom: 1px dashed white; }
+  border-bottom: 1px solid white; }
 
 main {
   display: block;
@@ -89,4 +89,4 @@ section.map {
     border: 1px solid white;
     box-sizing: border-box; }
 
-/*# sourceMappingURL=main4.scss.css.map */
+/*# sourceMappingURL=main5.scss.css.map */
