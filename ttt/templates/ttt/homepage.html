@@ -43,3 +43,12 @@
 {% block footer %}
   {{footer.content|safe}}
 {% endblock %}
+
+{% block extrabody %}
+  <script type="text/javascript" src="{% static 'ttt/imageMapResizer.min.js' %}"></script>
+  <script type="text/javascript">
+    document.addEventListener("DOMContentLoaded", function(event) {
+        imageMapResize();
+    });
+  </script>
+{% endblock %}

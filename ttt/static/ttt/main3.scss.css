@@ -1,11 +1,16 @@
 body, html {
   margin: 0;
   padding: 0;
-  font-family: sans-serif;
+  font-family: 'Georgia', sans-serif;
   background: #889bb2;
+  background: #00b6ef;
   line-height: 1.5; }
 
 h1, h2, h3, h4 {
+  font-family: sans-serif;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  border-bottom: 2px solid white;
   color: white;
   margin: 0;
   margin-bottom: 1rem; }
@@ -49,15 +54,11 @@ section.left, section.right {
     display: block;
     width: 100%; }
 
-section.right {
-  border-left: 1px solid #fff6; }
-
 footer {
   padding: 40px;
   font-size: 0.9em;
   color: #0006;
   clear: both;
-  border-top: 1px solid #fff6;
   min-height: 400px; }
   @media (max-width: 500px) {
     footer {
@@ -71,6 +72,8 @@ section.map {
   section.map img {
     display: block;
     width: 100%;
-    height: auto; }
+    height: auto;
+    border: 1px solid white;
+    box-sizing: border-box; }
 
 /*# sourceMappingURL=main3.scss.css.map */
