@@ -5,7 +5,7 @@ $small: 500px;
 body, html {
   margin: 0;
   padding: 0;
-  font-family: 'Georgia', sans-serif;
+  font-family: 'Verdana', sans-serif;
   background: #889bb2;
   background: #00b6ef;
   line-height: 1.5;
@@ -25,8 +25,17 @@ h1 {
   font-size: 2em;
 }
 
+a {
+  color: white;
+  text-decoration: none;
+  font-weight: bold;
+  border-bottom: 1px dashed white;
+}
+
 main {
   display: block;
+  max-width: 1200px;
+  margin: auto;
 }
 
 header {
