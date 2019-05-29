@@ -65,9 +65,9 @@ section.left, section.right {
 footer {
   padding: 40px;
   font-size: 0.9em;
-  color: #0006;
   clear: both;
-  min-height: 400px; }
+  min-height: 400px;
+  max-width: 800px; }
   @media (max-width: 500px) {
     footer {
       padding: 20px; } }

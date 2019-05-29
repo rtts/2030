@@ -77,9 +77,9 @@ footer {
   padding: $margin;
   @media(max-width: $small) { padding: $margin-small }
   font-size: 0.9em;
-  color: #0006;
   clear: both;
   min-height: 400px;
+  max-width: 800px;
 }
 
 section.map {
