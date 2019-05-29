@@ -45,6 +45,9 @@ section.left, section.right {
   @media (max-width: 500px) {
     section.left, section.right {
       padding: 20px; } }
+  section.left img, section.right img {
+    display: block;
+    width: 100%; }
 
 section.right {
   border-left: 1px solid #fff6; }
@@ -60,9 +63,14 @@ footer {
     footer {
       padding: 20px; } }
 
-section.map img {
-  display: block;
-  width: 100%;
-  height: auto; }
+section.map {
+  padding: 40px; }
+  @media (max-width: 500px) {
+    section.map {
+      padding: 20px; } }
+  section.map img {
+    display: block;
+    width: 100%;
+    height: auto; }
 
-/*# sourceMappingURL=main2.scss.css.map */
+/*# sourceMappingURL=main3.scss.css.map */

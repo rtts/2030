@@ -23,7 +23,8 @@ class Config(models.Model):
     ]
 
     parameter = models.PositiveIntegerField(choices=TYPES, unique=True)
-    content = RichTextField('Inhoud', blank=True)
+    content = RichTextField('inhoud', blank=True)
+    image = models.ImageField('afbeelding', blank=True)
 
     def __str__(self):
         return "{}. {}".format(self.parameter, self.get_parameter_display())
