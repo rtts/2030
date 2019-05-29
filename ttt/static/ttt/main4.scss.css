@@ -73,11 +73,16 @@ footer {
       padding: 20px; } }
 
 section.map {
+  clear: both;
+  color: #f319a6;
+  font-size: 19px;
+  font-weight: bold;
   padding: 40px; }
   @media (max-width: 500px) {
     section.map {
       padding: 20px; } }
   section.map img {
+    margin-top: 1em;
     display: block;
     width: 100%;
     height: auto;
