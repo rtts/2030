@@ -1,7 +1,0 @@
-Django
-django-ckeditor
-django-extensions
-django-embed-video
-easy-thumbnails
-psycopg2 --no-binary psycopg2
-git+https://github.com/rtts/django-simplesass.git
